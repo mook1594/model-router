@@ -1,7 +1,9 @@
 $ErrorActionPreference = "Stop"
 
-$llama = "D:\llama\llama-bin\Release\llama-server.exe"
-$config = "D:\llama\config\models.ini"
+$base = "D:\model-router"
+
+$llama = "$base\llama\bin\Release\llama-server.exe"
+$config = "$base\llama\config\models.ini"
 
 & $llama `
     --models-preset $config `
